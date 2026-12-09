@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Dark rounded badge background container -->
+    <path
+        android:fillColor="#171E2E"
+        android:pathData="M54,14 C76.09,14 94,31.91 94,54 C94,76.09 76.09,94 54,94 C31.91,94 14,76.09 14,54 C14,31.91 31.91,14 54,14 Z" />
+
+    <!-- Outer glowing ring accent -->
+    <path
+        android:strokeColor="#1E88E5"
+        android:strokeWidth="2.5"
+        android:fillColor="#00000000"
+        android:pathData="M54,18 C73.88,18 90,34.12 90,54 C90,73.88 73.88,90 54,90 C34.12,90 18,73.88 18,54 C18,34.12 34.12,18 54,18 Z" />
+
+    <!-- Candlestick Bar 1 (Left - Minor Dip / Base) -->
+    <path
+        android:fillColor="#1E88E5"
+        android:pathData="M34,48 L38,48 L38,66 L34,66 Z" />
+    <path
+        android:strokeColor="#1E88E5"
+        android:strokeWidth="2"
+        android:pathData="M36,42 L36,72" />
+
+    <!-- Candlestick Bar 2 (Middle - Bullish Green Growth) -->
+    <path
+        android:fillColor="#00E676"
+        android:pathData="M48,38 L52,38 L52,60 L48,60 Z" />
+    <path
+        android:strokeColor="#00E676"
+        android:strokeWidth="2"
+        android:pathData="M50,32 L50,68" />
+
+    <!-- Candlestick Bar 3 (Right - High Peak Surge) -->
+    <path
+        android:fillColor="#00E676"
+        android:pathData="M62,30 L66,30 L66,54 L62,54 Z" />
+    <path
+        android:strokeColor="#00E676"
+        android:strokeWidth="2"
+        android:pathData="M64,24 L64,62" />
+
+    <!-- Trending Pulse Surge Line & Arrow -->
+    <path
+        android:strokeColor="#00E676"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000"
+        android:pathData="M26,64 L36,54 L46,58 L64,34 L76,34" />
+
+    <!-- Arrowhead pointing up-right -->
+    <path
+        android:fillColor="#00E676"
+        android:pathData="M78,34 L68,28 L72,38 Z" />
+</vector>
